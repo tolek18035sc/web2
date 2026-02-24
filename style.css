@@ -1,0 +1,16 @@
+body {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #dceeef;
+    background-color: #91bad3;
+
+}
+img {
+    border-radius: 16px;
+}
+.songs {
+    width: 175px
+}
+.songs:hover {
+    width: 195px;
+}
